@@ -1,6 +1,7 @@
 """README.md의 목차를 폴더/마크다운 파일 기준으로 다시 생성한다."""
 from pathlib import Path
 import re
+from urllib.parse import quote
 
 ROOT = Path(__file__).resolve().parent.parent
 README = ROOT / "README.md"
@@ -26,8 +27,11 @@ def build_toc() -> str:
         total += len(files)
         lines = [f"### {folder.name} ({len(files)})", ""]
         for f in files:
-            rel = f.relative_to(ROOT).as_posix()
-            lines.append(f"- [{title_of(f)}]({rel})")
+            # 공백·+·한글 등이 있어도 링크가 깨지지 않도록 URL 인코딩
+            rel = quote(f.relative_to(ROOT).as_posix())
+            # 제목의 [ ] 가 링크 문법과 충돌하지 않도록 이스케이프
+            title = title_of(f).replace("[", r"\[").replace("]", r"\]")
+            lines.append(f"- [{title}]({rel})")
         sections.append("\n".join(lines))
     header = f"총 **{total}**개의 TIL\n"
     return "\n".join([header, *[s + "\n" for s in sections]]).rstrip()
