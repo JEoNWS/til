@@ -13,9 +13,13 @@
 ## 목차
 
 <!-- TOC START -->
-총 **1**개의 TIL
+총 **2**개의 TIL
 
-### Unity (1)
+### DirectX (1)
 
-- [private 필드를 인스펙터에 노출하려면 [SerializeField]](Unity/serializefield-private.md)
+- [빛은 간접광 + 직접광](DirectX/빛은 간접광 + 직접광.md)
+
+### 선형대수 (1)
+
+- [역행렬 조건](선형대수/역행렬 조건.md)
 <!-- TOC END -->
