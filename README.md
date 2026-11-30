@@ -13,10 +13,11 @@
 ## 목차
 
 <!-- TOC START -->
-총 **2**개의 TIL
+총 **3**개의 TIL
 
-### DirectX (1)
+### DirectX (2)
 
+- [그림자 구현하기](DirectX/%EA%B7%B8%EB%A6%BC%EC%9E%90%20%EA%B5%AC%ED%98%84%ED%95%98%EA%B8%B0.md)
 - [빛은 간접광 + 직접광](DirectX/%EB%B9%9B%EC%9D%80%20%EA%B0%84%EC%A0%91%EA%B4%91%20%2B%20%EC%A7%81%EC%A0%91%EA%B4%91.md)
 
 ### 선형대수 (1)
