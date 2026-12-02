@@ -13,10 +13,11 @@
 ## 목차
 
 <!-- TOC START -->
-총 **4**개의 TIL
+총 **5**개의 TIL
 
-### DirectX (3)
+### DirectX (4)
 
+- [HDR](DirectX/HDR.md)
 - [그림자 구현하기](DirectX/%EA%B7%B8%EB%A6%BC%EC%9E%90%20%EA%B5%AC%ED%98%84%ED%95%98%EA%B8%B0.md)
 - [빛은 간접광 + 직접광](DirectX/%EB%B9%9B%EC%9D%80%20%EA%B0%84%EC%A0%91%EA%B4%91%20%2B%20%EC%A7%81%EC%A0%91%EA%B4%91.md)
 - [텍스쳐 관련 객체](DirectX/%ED%85%8D%EC%8A%A4%EC%B3%90%20%EA%B4%80%EB%A0%A8%20%EA%B0%9D%EC%B2%B4.md)
