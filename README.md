@@ -13,13 +13,14 @@
 ## 목차
 
 <!-- TOC START -->
-총 **11**개의 TIL
+총 **12**개의 TIL
 
-### DirectX (10)
+### DirectX (11)
 
 - [Bloom](DirectX/Bloom.md)
 - [Forward vs Deferred](DirectX/Forward%20vs%20Deferred.md)
 - [HDR](DirectX/HDR.md)
+- [LOD](DirectX/LOD.md)
 - [그림자 구현하기](DirectX/%EA%B7%B8%EB%A6%BC%EC%9E%90%20%EA%B5%AC%ED%98%84%ED%95%98%EA%B8%B0.md)
 - [빛은 간접광 + 직접광](DirectX/%EB%B9%9B%EC%9D%80%20%EA%B0%84%EC%A0%91%EA%B4%91%20%2B%20%EC%A7%81%EC%A0%91%EA%B4%91.md)
 - [안티 앨리어싱](DirectX/%EC%95%88%ED%8B%B0%20%EC%95%A8%EB%A6%AC%EC%96%B4%EC%8B%B1.md)
