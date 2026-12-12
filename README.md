@@ -13,7 +13,7 @@
 ## 목차
 
 <!-- TOC START -->
-총 **12**개의 TIL
+총 **13**개의 TIL
 
 ### DirectX (11)
 
@@ -29,7 +29,8 @@
 - [프러스텀 컬링](DirectX/%ED%94%84%EB%9F%AC%EC%8A%A4%ED%85%80%20%EC%BB%AC%EB%A7%81.md)
 - [프로파일링 (시간 측정)](DirectX/%ED%94%84%EB%A1%9C%ED%8C%8C%EC%9D%BC%EB%A7%81.md)
 
-### 선형대수 (1)
+### 선형대수 (2)
 
 - [역행렬 조건](%EC%84%A0%ED%98%95%EB%8C%80%EC%88%98/%EC%97%AD%ED%96%89%EB%A0%AC%20%EC%A1%B0%EA%B1%B4.md)
+- [정규직교행렬 조건](%EC%84%A0%ED%98%95%EB%8C%80%EC%88%98/%EC%A0%95%EA%B7%9C%EC%A7%81%EA%B5%90%ED%96%89%EB%A0%AC%20%EC%A1%B0%EA%B1%B4.md)
 <!-- TOC END -->
