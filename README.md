@@ -13,9 +13,9 @@
 ## 목차
 
 <!-- TOC START -->
-총 **14**개의 TIL
+총 **15**개의 TIL
 
-### DirectX (12)
+### DirectX (13)
 
 - [Bloom](DirectX/Bloom.md)
 - [Forward vs Deferred](DirectX/Forward%20vs%20Deferred.md)
@@ -27,6 +27,7 @@
 - [안티 앨리어싱](DirectX/%EC%95%88%ED%8B%B0%20%EC%95%A8%EB%A6%AC%EC%96%B4%EC%8B%B1.md)
 - [인스턴싱](DirectX/%EC%9D%B8%EC%8A%A4%ED%84%B4%EC%8B%B1.md)
 - [텍스쳐 관련 객체](DirectX/%ED%85%8D%EC%8A%A4%EC%B3%90%20%EA%B4%80%EB%A0%A8%20%EA%B0%9D%EC%B2%B4.md)
+- [패스들](DirectX/%ED%8C%A8%EC%8A%A4%EB%93%A4.md)
 - [프러스텀 컬링](DirectX/%ED%94%84%EB%9F%AC%EC%8A%A4%ED%85%80%20%EC%BB%AC%EB%A7%81.md)
 - [프로파일링 (시간 측정)](DirectX/%ED%94%84%EB%A1%9C%ED%8C%8C%EC%9D%BC%EB%A7%81.md)
 
