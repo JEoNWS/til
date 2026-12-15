@@ -13,11 +13,12 @@
 ## 목차
 
 <!-- TOC START -->
-총 **15**개의 TIL
+총 **16**개의 TIL
 
-### DirectX (13)
+### DirectX (14)
 
 - [Bloom](DirectX/Bloom.md)
+- [CPU & GPU](DirectX/CPU%20%26%20GPU.md)
 - [Forward vs Deferred](DirectX/Forward%20vs%20Deferred.md)
 - [HDR](DirectX/HDR.md)
 - [LOD](DirectX/LOD.md)
