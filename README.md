@@ -13,14 +13,15 @@
 ## 목차
 
 <!-- TOC START -->
-총 **16**개의 TIL
+총 **18**개의 TIL
 
-### DirectX (14)
+### DirectX (15)
 
 - [Bloom](DirectX/Bloom.md)
 - [CPU & GPU](DirectX/CPU%20%26%20GPU.md)
 - [Forward vs Deferred](DirectX/Forward%20vs%20Deferred.md)
 - [HDR](DirectX/HDR.md)
+- [ImGUI](DirectX/ImGUI.md)
 - [LOD](DirectX/LOD.md)
 - [객체 수명주기](DirectX/%EA%B0%9D%EC%B2%B4%20%EC%88%98%EB%AA%85%EC%A3%BC%EA%B8%B0.md)
 - [그림자 구현하기](DirectX/%EA%B7%B8%EB%A6%BC%EC%9E%90%20%EA%B5%AC%ED%98%84%ED%95%98%EA%B8%B0.md)
@@ -31,6 +32,10 @@
 - [패스들](DirectX/%ED%8C%A8%EC%8A%A4%EB%93%A4.md)
 - [프러스텀 컬링](DirectX/%ED%94%84%EB%9F%AC%EC%8A%A4%ED%85%80%20%EC%BB%AC%EB%A7%81.md)
 - [프로파일링 (시간 측정)](DirectX/%ED%94%84%EB%A1%9C%ED%8C%8C%EC%9D%BC%EB%A7%81.md)
+
+### Procedural (1)
+
+- [절차적 생성 (언덕) 1](Procedural/%EC%A0%88%EC%B0%A8%EC%A0%81%20%EC%83%9D%EC%84%B1%20%28%EC%96%B8%EB%8D%95%29%201.md)
 
 ### 선형대수 (2)
 
