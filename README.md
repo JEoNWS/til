@@ -13,7 +13,7 @@
 ## 목차
 
 <!-- TOC START -->
-총 **18**개의 TIL
+총 **19**개의 TIL
 
 ### DirectX (15)
 
@@ -33,9 +33,10 @@
 - [프러스텀 컬링](DirectX/%ED%94%84%EB%9F%AC%EC%8A%A4%ED%85%80%20%EC%BB%AC%EB%A7%81.md)
 - [프로파일링 (시간 측정)](DirectX/%ED%94%84%EB%A1%9C%ED%8C%8C%EC%9D%BC%EB%A7%81.md)
 
-### Procedural (1)
+### Procedural (2)
 
-- [절차적 생성 (언덕) 1](Procedural/%EC%A0%88%EC%B0%A8%EC%A0%81%20%EC%83%9D%EC%84%B1%20%28%EC%96%B8%EB%8D%95%29%201.md)
+- [절차적 생성 (바이옴)](Procedural/%EC%A0%88%EC%B0%A8%EC%A0%81%20%EC%83%9D%EC%84%B1%20%28%EB%B0%94%EC%9D%B4%EC%98%B4%29.md)
+- [절차적 생성 (언덕)](Procedural/%EC%A0%88%EC%B0%A8%EC%A0%81%20%EC%83%9D%EC%84%B1%20%28%EC%96%B8%EB%8D%95%29.md)
 
 ### 선형대수 (2)
 
